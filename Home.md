@@ -3,7 +3,7 @@
 #### Links
 
 [Forum Topic](http://forum.minetest.net/viewtopic.php?id=2155)<br>
-[GitLab Repository](https://gitlab.com/VanessaE/pipeworks)<br>
+[GitHub Repository](https://github.com/mt-mods/pipeworks)<br>
 [Minetest Website](http://www.minetest.net/)<br>
 
 #### Description
